@@ -8,6 +8,16 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
 
+## 2026-11-28: low-score follow-up
+
+- Every survey answer scored 6 or less becomes an alert with a state (Pendiente, En curso, Resuelta),
+  an owner, notes and whether the customer was contacted (only when they consented). The history is
+  append-only; the answer itself never changes.
+- A "Notas bajas" page with filters, counts per state and the average time to resolve, linked from
+  the satisfaction page and the dashboard. A new role permission decides who can act on alerts.
+- Shipped as two chained pull requests (storage, then panel). Independently verified (permission
+  matrix, migration on a copy with every row kept) and reviewed for risk and reliability.
+
 ## 2026-11-28: branded survey QR cards in print and social formats
 
 - The survey card page prints in several formats: a sheet of cards, A4, A5 and A6 posters (one table

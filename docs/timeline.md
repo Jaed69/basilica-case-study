@@ -10,7 +10,7 @@ Dates are merge dates on the private repository's `main`, from `gh pr list --sta
 | CI/CD | 2026-11-13 | commits | Deploy on every push to `main` |
 | Complaints book | 2026-11-13 | commits | Libro de Reclamaciones form and API: yearly codes, legal deadline, email copies, admin list and CSV |
 | Accounts and orders | 2026-11-24 to 2026-11-27 | #3, #16 | Emailed-code sign-in, pickup orders priced from the menu, per-store board; breads and drinks for pickup |
-| Surveys | 2026-11-24 to 2026-11-28 | #3, #9, #22, #37 | QR satisfaction survey, numbered QR cards, store picker, limits; satisfaction by store and week; branded cards in A4, A5, A6, sticker and social formats |
+| Surveys | 2026-11-24 to 2026-11-28 | #3, #9, #22, #37-#39 | QR satisfaction survey, numbered QR cards, store picker, limits; satisfaction by store and week; branded cards in A4, A5, A6, sticker and social formats; low-score follow-up with states and owner |
 | Base and backups | 2026-11-27 | #8, #10 | Nightly checked copies, restore test, system documentation |
 | Roles | 2026-11-26 to 2026-11-27 | #4, #7, #11 | Staff users managed from the panel; configurable roles with per-section permissions |
 | Mini CRM | 2026-11-27 | #12, #14, #22 | Contacts with duplicate review, timeline and access log; home dashboard |
