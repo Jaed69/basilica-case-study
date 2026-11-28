@@ -8,6 +8,18 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
 
+## 2026-11-28: distraction-free survey and versioned survey definitions
+
+- The customer survey and its thank-you page drop the site's header, footer and intro animation: a
+  brand mark, one card and the legal links. The thank-you page draws a check seal before the title,
+  message and review button; reduced motion keeps only fades.
+- An approved design for configurable surveys by purpose (versions with draft and preview, a closed
+  list of question types including several products and the staff who served, an editable ending).
+- First step built: surveys and numbered versions in the database, today's form stored as
+  "Satisfacción" version 1, every answer linked to the version it was given on, and an endpoint that
+  serves the published definition. Independently verified (every existing answer unchanged) and
+  reviewed for risk and reliability.
+
 ## 2026-11-28: low-score follow-up
 
 - Every survey answer scored 6 or less becomes an alert with a state (Pendiente, En curso, Resuelta),

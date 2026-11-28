@@ -48,3 +48,13 @@ Print formats with the brand, 2026-11-28. Demo points; the QR codes point to a l
 | A5 posters, one table per page | [1280-dark](admin/encuesta-a5-1280-dark.png) |
 | 5 cm square stickers | [1280-dark](admin/encuesta-stickers-1280-dark.png) |
 | Social media post and story previews | [1280-dark](admin/encuesta-redes-1280-dark.png) |
+
+## Customer survey (added)
+
+The public survey page after the distraction-free redesign, 2026-11-28. Public pages with no
+answers or business data; the browser's language was English, so the site served the English version.
+
+| Page | Captures |
+| --- | --- |
+| Survey | [1280-dark](survey/encuesta-1280-dark.png), [375-light](survey/encuesta-375-light.png) |
+| Thank-you page | [1280-dark](survey/gracias-1280-dark.png), [375-light](survey/gracias-375-light.png) |
