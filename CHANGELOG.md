@@ -5,10 +5,18 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 
 ## Unreleased
 
-- Staff panel redesign (in progress): side menu grouped by area, top bar with the page path, quick
-  search with `Ctrl+K` scoped to what each user may open, a guided "Asistente IA" settings page.
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
+
+## 2026-11-28: staff panel redesign
+
+- Side menu grouped by area (Inicio, Ventas, Clientes, Calidad, Asistente IA, Administración) with
+  counts scoped by store and permission, a top bar with the page path, and a quick search (`Ctrl+K`)
+  that only returns records the user may open. Independently verified: no blockers.
+- Every screen polished: page header with the main action, stat cards, badges with words, tables with
+  their filters, timelines, chat bubbles; light, dark and phone layouts. Presentation only, checked by
+  comparing every form and link on 34 pages for 3 roles against the previous version.
+- Screenshots with demo data in [docs/screenshots](docs/screenshots/README.md).
 
 ## 2026-11-28: Assistant settings module
 

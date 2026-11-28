@@ -11,6 +11,10 @@ text on social channels using only the business's own data. The public site is
 the engineering process and the outcomes. It contains no business code, no customer data and no
 credentials. Code fragments here are short illustrative pseudo-code.
 
+
+![Staff panel home dashboard (demo data)](docs/screenshots/admin/resumen-desktop-light.png)
+
+More captures, light, dark and phone: [docs/screenshots](docs/screenshots/README.md).
 ## My role
 
 Full-stack and AI engineering: architecture, Go API, Astro site, deployment, and the design of the
