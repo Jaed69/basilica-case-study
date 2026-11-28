@@ -16,6 +16,8 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Every screen polished: page header with the main action, stat cards, badges with words, tables with
   their filters, timelines, chat bubbles; light, dark and phone layouts. Presentation only, checked by
   comparing every form and link on 34 pages for 3 roles against the previous version.
+- The panel takes the public site's identity: brand palette in light and dark (contrast ≥ 4.5:1),
+  self-hosted Montserrat, the official logo and favicon.
 - Screenshots with demo data in [docs/screenshots](docs/screenshots/README.md).
 
 ## 2026-11-28: Assistant settings module

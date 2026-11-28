@@ -12,7 +12,7 @@ the engineering process and the outcomes. It contains no business code, no custo
 credentials. Code fragments here are short illustrative pseudo-code.
 
 
-![Staff panel home dashboard (demo data)](docs/screenshots/admin/resumen-desktop-light.png)
+![Staff panel home dashboard (demo data)](docs/screenshots/admin/resumen-1280-light.png)
 
 More captures, light, dark and phone: [docs/screenshots](docs/screenshots/README.md).
 ## My role

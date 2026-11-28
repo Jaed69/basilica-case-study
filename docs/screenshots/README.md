@@ -23,17 +23,17 @@ The public site pages may be captured from production, since they show no person
 
 ## Staff panel (added)
 
+With the brand identity of the public site (palette, Montserrat, logo), 2026-11-28.
+
 | Screen | Captures |
 | --- | --- |
-| Home dashboard | [desktop-dark](admin/resumen-desktop-dark.png) · [desktop-light](admin/resumen-desktop-light.png) · [phone](admin/resumen-phone.png) |
-| Order board by status | [desktop-dark](admin/pedidos-desktop-dark.png) · [desktop-light](admin/pedidos-desktop-light.png) · [phone](admin/pedidos-phone.png) |
-| Contact card with its timeline | [desktop-dark](admin/contactos-1-desktop-dark.png) · [desktop-light](admin/contactos-1-desktop-light.png) · [phone](admin/contactos-1-phone.png) |
-| Duplicate contacts compared side by side | [desktop-dark](admin/contactos-duplicados-desktop-dark.png) · [desktop-light](admin/contactos-duplicados-desktop-light.png) · [phone](admin/contactos-duplicados-phone.png) |
-| A conversation (staff view) | [desktop-dark](admin/conversaciones-1-desktop-dark.png) · [desktop-light](admin/conversaciones-1-desktop-light.png) · [phone](admin/conversaciones-1-phone.png) |
-| Assistant simulator | [desktop-dark](admin/conversaciones-simulador-desktop-dark.png) · [desktop-light](admin/conversaciones-simulador-desktop-light.png) · [phone](admin/conversaciones-simulador-phone.png) |
-| Asistente IA settings (key masked) | [desktop-dark](admin/asistente-desktop-dark.png) · [desktop-light](admin/asistente-desktop-light.png) · [phone](admin/asistente-phone.png) |
-| Satisfaction by store and week | [desktop-dark](admin/encuestas-satisfaccion-desktop-dark.png) · [desktop-light](admin/encuestas-satisfaccion-desktop-light.png) · [phone](admin/encuestas-satisfaccion-phone.png) |
-| Complaints book with deadline badges | [desktop-dark](admin/reclamos-desktop-dark.png) · [desktop-light](admin/reclamos-desktop-light.png) · [phone](admin/reclamos-phone.png) |
-| Role editor: permission grid | [desktop-dark](admin/roles-1-desktop-dark.png) · [desktop-light](admin/roles-1-desktop-light.png) · [phone](admin/roles-1-phone.png) |
-| Quick search results | [desktop-dark](admin/buscar-q-Demo-desktop-dark.png) · [desktop-light](admin/buscar-q-Demo-desktop-light.png) · [phone](admin/buscar-q-Demo-phone.png) |
-| Sign-in | [desktop-dark](admin/login-desktop-dark.png) · [desktop-light](admin/login-desktop-light.png) · [phone](admin/login-phone.png) |
+| Home dashboard | [1280-dark](admin/resumen-1280-dark.png) · [1280-light](admin/resumen-1280-light.png) · [375-dark](admin/resumen-375-dark.png) · [375-light](admin/resumen-375-light.png) |
+| Order board by status | [1280-dark](admin/pedidos-1280-dark.png) · [1280-light](admin/pedidos-1280-light.png) · [375-dark](admin/pedidos-375-dark.png) · [375-light](admin/pedidos-375-light.png) |
+| Contact card with its timeline | [1280-dark](admin/contacto-1280-dark.png) · [1280-light](admin/contacto-1280-light.png) · [375-dark](admin/contacto-375-dark.png) · [375-light](admin/contacto-375-light.png) |
+| Conversations inbox | [1280-dark](admin/conversaciones-1280-dark.png) · [1280-light](admin/conversaciones-1280-light.png) · [375-dark](admin/conversaciones-375-dark.png) · [375-light](admin/conversaciones-375-light.png) |
+| Asistente IA settings (key masked) | [1280-dark](admin/asistente-1280-dark.png) · [1280-light](admin/asistente-1280-light.png) · [375-dark](admin/asistente-375-dark.png) · [375-light](admin/asistente-375-light.png) |
+| Complaints book with deadline badges | [1280-dark](admin/reclamos-1280-dark.png) · [1280-light](admin/reclamos-1280-light.png) · [375-dark](admin/reclamos-375-dark.png) · [375-light](admin/reclamos-375-light.png) |
+| Role editor: permission grid | [1280-dark](admin/roles-1280-dark.png) · [1280-light](admin/roles-1280-light.png) · [375-dark](admin/roles-375-dark.png) · [375-light](admin/roles-375-light.png) |
+| Sign-in | [1280-dark](admin/login-1280-dark.png) · [1280-light](admin/login-1280-light.png) · [375-dark](admin/login-375-dark.png) · [375-light](admin/login-375-light.png) |
+| Menu collapsed to icons | [1280-dark](admin/collapsed-1280-dark.png) · [1280-light](admin/collapsed-1280-light.png) |
+| Phone menu panel | [375-dark](admin/menu-open-375-dark.png) · [375-light](admin/menu-open-375-light.png) |
