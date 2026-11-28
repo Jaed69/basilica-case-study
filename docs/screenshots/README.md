@@ -37,3 +37,14 @@ With the brand identity of the public site (palette, Montserrat, logo), 2026-11-
 | Sign-in | [1280-dark](admin/login-1280-dark.png) · [1280-light](admin/login-1280-light.png) · [375-dark](admin/login-375-dark.png) · [375-light](admin/login-375-light.png) |
 | Menu collapsed to icons | [1280-dark](admin/collapsed-1280-dark.png) · [1280-light](admin/collapsed-1280-light.png) |
 | Phone menu panel | [375-dark](admin/menu-open-375-dark.png) · [375-light](admin/menu-open-375-light.png) |
+
+## Survey QR cards (added)
+
+Print formats with the brand, 2026-11-28. Demo points; the QR codes point to a local test instance.
+
+| Format | Capture |
+| --- | --- |
+| Card sheet | [1280-dark](admin/encuesta-tarjetas-1280-dark.png) |
+| A5 posters, one table per page | [1280-dark](admin/encuesta-a5-1280-dark.png) |
+| 5 cm square stickers | [1280-dark](admin/encuesta-stickers-1280-dark.png) |
+| Social media post and story previews | [1280-dark](admin/encuesta-redes-1280-dark.png) |

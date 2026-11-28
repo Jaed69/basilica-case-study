@@ -8,6 +8,16 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
 
+## 2026-11-28: branded survey QR cards in print and social formats
+
+- The survey card page prints in several formats: a sheet of cards, A4, A5 and A6 posters (one table
+  per page), square stickers (5, 7 or 10 cm on A4 with a cut line), and post (1080 × 1080) and story
+  (1080 × 1920) images for social media, drawn in the browser.
+- Every format carries the brand: logo, palette, Montserrat, and the windmill in the QR centre. The
+  QR uses high error correction so the logo does not stop it scanning; checked by decoding every
+  code, also at small sizes and from the exported image.
+- Screenshots with demo data in [docs/screenshots](docs/screenshots/README.md).
+
 ## 2026-11-28: staff panel redesign
 
 - Side menu grouped by area (Inicio, Ventas, Clientes, Calidad, Asistente IA, Administración) with
