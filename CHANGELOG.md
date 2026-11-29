@@ -8,6 +8,18 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
 
+## 2026-11-29: the survey is drawn from its published version
+
+- The survey page now draws its questions from the published version stored in the database, so
+  questions can change without a new deploy. "What did you order?" takes several products, each
+  shown as a removable chip; the thank-you page shows the version's ending.
+- Each answer is checked against the version the customer saw and stored with one row per answered
+  question, while the existing columns keep the panel, CSV and alerts working. The new version was
+  published by migration; earlier answers stay on version 1.
+- Shipped as two chained pull requests (API, then web). Independently verified (every stored answer
+  unchanged, all-or-nothing writes, hostile labels never become page elements) and reviewed for
+  risk and reliability.
+
 ## 2026-11-28: distraction-free survey and versioned survey definitions
 
 - The customer survey and its thank-you page drop the site's header, footer and intro animation: a
