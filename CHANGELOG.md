@@ -8,6 +8,17 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
 
+## 2026-11-29: one results page for the surveys
+
+- One "Resultados" page replaces the two survey summaries: filtered by period (7 days, 30 days, 8 weeks
+  or exact dates), store and survey, so figures never mix surveys.
+- Every average, NPS and percentage shows how many answers it rests on; below 10 answers it is
+  attenuated and marked "few answers", never hidden. The headline compares with the previous period.
+- A weekly chart and per-question results read the answers already stored: wait times with the score
+  of those who chose them, dishes as guests wrote them, ratings, tables, latest comments, and staff
+  listed by name with their comments and no score or ranking.
+- Screenshots: `docs/screenshots/quality/results-desktop.png`, `results-few-answers-phone.png` (demo data).
+
 ## 2026-11-29: low-score cases with the store
 
 - A low score nobody has acted on shows the time left or how long it has been overdue, against a
