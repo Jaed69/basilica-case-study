@@ -8,6 +8,11 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
 
+## 2026-11-29: survey setup in its own menu group
+
+- The quality menu keeps only the daily work (results, low scores, complaints book); survey design,
+  QR points and limits moved to a group of their own, shown only to people who configure surveys.
+
 ## 2026-11-29: a summary that leads with what needs action
 
 - The panel's home now opens with "needs attention today": overdue and pending low-score cases, cases
