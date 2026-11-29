@@ -8,6 +8,11 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
 
+## 2026-11-29: search for what you ordered
+
+- "What did you order?" became a search over the menu, with its sections as quick filters, and guests
+  can add a dish that is not listed.
+
 ## 2026-11-29: survey page redesign
 
 - Each question sits in its own card with an icon and its number; the 0-10 scale stays neutral until
