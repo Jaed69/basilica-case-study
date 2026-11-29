@@ -8,6 +8,16 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
 
+## 2026-11-29: a summary that leads with what needs action
+
+- The panel's home now opens with "needs attention today": overdue and pending low-score cases, cases
+  waiting for a store, claims overdue or due soon, a store whose weekly score fell, and a dish repeated
+  in low scores, each with its count and a link; with nothing pending it says so.
+- A store counts as falling only when both weeks have at least 10 answers; both thresholds are editable
+  by management.
+- Empty blocks shrink to one line, and the week's satisfaction marks figures with few answers.
+- Screenshot: `docs/screenshots/quality/summary-attention-desktop.png` (demo data).
+
 ## 2026-11-29: one results page for the surveys
 
 - One "Resultados" page replaces the two survey summaries: filtered by period (7 days, 30 days, 8 weeks
