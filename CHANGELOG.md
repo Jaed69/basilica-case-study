@@ -8,6 +8,16 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
 
+## 2026-11-29: survey page redesign
+
+- Each question sits in its own card with an icon and its number; the 0-10 scale stays neutral until
+  chosen (two rows on phones), table service is rated with stars, and choices are large tiles.
+- A slim progress bar and the send button stay docked on phones; the thank-you moment names the store
+  and offers the Google review to every guest, whatever the score.
+- Choices grounded in survey research (neutral scales, labelled ends, stars over faces, 44 px targets)
+  and checked for contrast in light and dark.
+- Screenshots: `docs/screenshots/survey/redesign-phone-dark.png`, `redesign-desktop-light.png` (demo data).
+
 ## 2026-11-29: several surveys and a staff question
 
 - Staff create more than one survey, each with a purpose (satisfaction, product, social media, other),
