@@ -8,6 +8,18 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
 
+## 2026-11-29: survey editor with preview and publishing
+
+- Staff with the survey-design permission edit a draft of a survey from the panel: add, edit, reorder
+  and remove questions of a closed list of types, and change the closing message. Every save is
+  validated, so a draft is always publishable.
+- A preview link (valid one hour, stored only as a hash, kept out of analytics) opens the public survey
+  with the draft and a notice that answers are not saved.
+- Publishing shows what changed against the live version, warns when a question that reports rely on
+  changes meaning, and switches versions in one transaction; earlier answers keep their version.
+- Independently verified (permissions, hostile input, migration, browser end to end; two issues found
+  and fixed before release) and reviewed for risk and reliability.
+
 ## 2026-11-29: the survey is drawn from its published version
 
 - The survey page now draws its questions from the published version stored in the database, so
