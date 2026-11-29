@@ -8,6 +8,17 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
 
+## 2026-11-29: several surveys and a staff question
+
+- Staff create more than one survey, each with a purpose (satisfaction, product, social media, other),
+  and choose which survey each QR point opens; existing points keep the satisfaction survey.
+- The satisfaction figures and the dashboard score count only satisfaction answers, so other surveys
+  never move them; low scores of any survey still raise an alert naming its survey.
+- A per-store staff list (first name and last-name initial, switched off rather than deleted) feeds a
+  "who served you?" question; each answer keeps the person and the name as it was shown.
+- Independently verified (permissions, migration on a copy of the previous schema, reports, browser
+  end to end) and reviewed for risk and reliability.
+
 ## 2026-11-29: survey editor with preview and publishing
 
 - Staff with the survey-design permission edit a draft of a survey from the panel: add, edit, reorder
