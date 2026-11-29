@@ -8,6 +8,18 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
 
+## 2026-11-29: low-score cases with the store
+
+- A low score nobody has acted on shows the time left or how long it has been overdue, against a
+  deadline management sets (48 hours by default); overdue cases come first and have their own count.
+- Management can ask the store about a case from the panel; the store's own list gets an e-mail with a
+  link and no guest contact details, and the case waits for the store's account.
+- A store's manager sees only that store's cases, replies there, and never sees the guest's contact
+  details or management's notes; resolving stays with management.
+- Checked by an independent verifier (access by store, history kept across the migration) and an
+  approved code review.
+- Screenshots: `docs/screenshots/quality/cases-list-desktop.png`, `case-store-reply-desktop.png` (demo data).
+
 ## 2026-11-29: search for what you ordered
 
 - "What did you order?" became a search over the menu, with its sections as quick filters, and guests
