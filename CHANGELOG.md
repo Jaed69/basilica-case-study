@@ -8,6 +8,13 @@ Milestones of the Basílica project, newest first. Dates are merge dates on the 
 - Channel adapters for WhatsApp, Messenger/Instagram and TikTok: waiting on the client's business
   accounts and platform reviews.
 
+## 2026-11-30: survey points in bulk, rooms and a survey-only place
+
+- QR points can be created many at a time: the numbers continue on their own and the codes are built
+  from the place's letter, all or nothing.
+- Rooms join tables as a numbered point kind, and a new place takes part only in surveys (quality pages
+  and users), not in the complaints book, orders or the public site.
+
 ## 2026-11-29: survey setup in its own menu group
 
 - The quality menu keeps only the daily work (results, low scores, complaints book); survey design,
